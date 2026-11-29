@@ -2721,7 +2721,7 @@
   },
   {
    "time": "2026-11-29T22:00:00.000Z",
-   "samples": 1,
+   "samples": 2,
    "temp": -2.11,
    "hum": 99,
    "dew": -2.22,
@@ -2730,8 +2730,8 @@
    "wbStull": -2.34,
    "wind": 0,
    "gust": 0,
-   "press": 1011.5,
-   "pressAbs": 989.5,
+   "press": 1011.35,
+   "pressAbs": 989.35,
    "rainRate": 0,
    "dir": 320,
    "rain": 0
