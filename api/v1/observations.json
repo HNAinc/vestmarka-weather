@@ -2582,6 +2582,23 @@
    "rainRate": 0,
    "dir": 310,
    "rain": 0
+  },
+  {
+   "time": "2026-11-29T14:00:00.000Z",
+   "samples": 1,
+   "temp": -2,
+   "hum": 99,
+   "dew": -2.11,
+   "feels": -2,
+   "wb": -2.05,
+   "wbStull": -2.22,
+   "wind": 0,
+   "gust": 0,
+   "press": 1013.2,
+   "pressAbs": 991.2,
+   "rainRate": 0,
+   "dir": 322,
+   "rain": 0
   }
  ],
  "sources": {
