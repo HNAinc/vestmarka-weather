@@ -531,3 +531,4 @@
 {"t":1796292058000,"temp":5.28,"hum":67,"dew":-0.33,"feels":5.28,"wb":2.9,"wbStull":2.32,"wind":0.09,"gust":0.49,"dir":275,"press":1019.6,"pressAbs":998,"rain":0,"rainRate":0}
 {"t":1796293850000,"temp":6.39,"hum":63,"dew":-0.11,"feels":6.39,"wb":3.59,"wbStull":3.02,"wind":0.4,"gust":0.98,"dir":287,"press":1020,"pressAbs":998,"rain":0,"rainRate":0}
 {"t":1796295642000,"temp":6,"hum":65,"dew":-0.06,"feels":6,"wb":3.4,"wbStull":2.83,"wind":0.4,"gust":0.49,"dir":263,"press":1020,"pressAbs":998.3,"rain":0,"rainRate":0}
+{"t":1796297434000,"temp":5.89,"hum":68,"dew":0.44,"feels":5.89,"wb":3.53,"wbStull":2.97,"wind":0,"gust":0,"dir":311,"press":1020.3,"pressAbs":998.3,"rain":0,"rainRate":0}
