@@ -31,12 +31,12 @@
   "rainRate": 0
  },
  "forecast_now": {
-  "issued_at": "2026-12-10T09:52:11+01:00",
-  "temp": -3.4,
+  "issued_at": "2026-12-10T10:27:51+01:00",
+  "temp": -3.3,
   "feels": -7,
-  "wind": 2.5,
-  "gust": 7.1,
-  "dir": 293,
+  "wind": 2.8,
+  "gust": 6.6,
+  "dir": 288,
   "precip": 0,
   "symbol": "partlycloudy_day"
  },
