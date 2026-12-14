@@ -1,6 +1,6 @@
 {
  "location": "Vestmarka skianlegg",
- "observed_at": "2026-12-14T22:00:47.000Z",
+ "observed_at": "2026-12-14T22:30:39.000Z",
  "units": {
   "temp": "°C",
   "wb": "°C",
@@ -16,28 +16,28 @@
   "rainRate": "mm/h"
  },
  "observation": {
-  "temp": -4.78,
+  "temp": -4.61,
   "hum": 99,
-  "dew": -4.89,
-  "feels": -4.78,
-  "wb": -4.82,
-  "wbStull": -5.02,
+  "dew": -4.72,
+  "feels": -4.61,
+  "wb": -4.66,
+  "wbStull": -4.85,
   "wind": 0,
   "gust": 0,
   "dir": 322,
-  "press": 1004.1,
+  "press": 1004.4,
   "pressAbs": 982.1,
   "rain": 0,
   "rainRate": 0
  },
  "forecast_now": {
-  "issued_at": "2026-12-14T22:58:01+01:00",
-  "temp": -4.5,
-  "feels": -4.5,
+  "issued_at": "2026-12-14T23:22:02+01:00",
+  "temp": -4.3,
+  "feels": -4.3,
   "wind": 0.6,
   "gust": 1.9,
-  "dir": 102,
-  "precip": 0.5,
+  "dir": 107,
+  "precip": 0.7,
   "symbol": "snow"
  },
  "sources": {
