@@ -1,6 +1,6 @@
 {
  "location": "Vestmarka skianlegg",
- "observed_at": "2026-12-16T18:30:42.000Z",
+ "observed_at": "2026-12-16T19:00:34.000Z",
  "units": {
   "temp": "°C",
   "wb": "°C",
@@ -16,29 +16,29 @@
   "rainRate": "mm/h"
  },
  "observation": {
-  "temp": 0.28,
+  "temp": 0.39,
   "hum": 99,
-  "dew": 0.17,
-  "feels": 0.28,
-  "wb": 0.22,
-  "wbStull": 0.07,
+  "dew": 0.28,
+  "feels": 0.39,
+  "wb": 0.33,
+  "wbStull": 0.18,
   "wind": 0,
   "gust": 0,
   "dir": 325,
   "press": 993.6,
-  "pressAbs": 971.9,
-  "rain": 3.8,
+  "pressAbs": 971.6,
+  "rain": 4.1,
   "rainRate": 0
  },
  "forecast_now": {
-  "issued_at": "2026-12-16T19:27:59+01:00",
+  "issued_at": "2026-12-16T19:57:57+01:00",
   "temp": 0.9,
   "feels": 0.9,
-  "wind": 0.8,
-  "gust": 1.9,
-  "dir": 253,
-  "precip": 0.4,
-  "symbol": "lightsleet"
+  "wind": 0.9,
+  "gust": 2,
+  "dir": 267,
+  "precip": 0,
+  "symbol": "cloudy"
  },
  "sources": {
   "station": "Ecowitt station at Vestmarka skianlegg via webkamera.jardar.no (Jardar IL)",
