@@ -17,23 +17,6 @@
  },
  "hours": [
   {
-   "time": "2026-12-24T00:00:00.000Z",
-   "samples": 1,
-   "temp": 2.28,
-   "hum": 99,
-   "dew": 2.11,
-   "feels": 2.28,
-   "wb": 2.22,
-   "wbStull": 2.08,
-   "wind": 0,
-   "gust": 0,
-   "press": 992.9,
-   "pressAbs": 970.9,
-   "rainRate": 0,
-   "dir": 337,
-   "rain": 2.3
-  },
-  {
    "time": "2026-12-24T06:00:00.000Z",
    "samples": 1,
    "temp": 2.22,
@@ -405,6 +388,23 @@
    "pressAbs": 959.7,
    "rainRate": 0,
    "dir": 302,
+   "rain": 0
+  },
+  {
+   "time": "2026-12-31T01:00:00.000Z",
+   "samples": 1,
+   "temp": -1.89,
+   "hum": 99,
+   "dew": -2,
+   "feels": -1.89,
+   "wb": -1.94,
+   "wbStull": -2.11,
+   "wind": 0,
+   "gust": 0,
+   "press": 981.4,
+   "pressAbs": 959.4,
+   "rainRate": 0,
+   "dir": 308,
    "rain": 0
   }
  ],
